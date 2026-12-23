@@ -21,7 +21,7 @@ Composes Blood's geospatial and systems ecosystem:
 
 ## Installation
 
-Add `geoio` to your Blood package (targets Blood `v0.0.19`):
+Add `geoio` to your Blood package (targets Blood `v0.0.21`):
 
 ```sh
 blood pkg add --name geoio github:adonm/blood-geoio@v0.1.0 --caps Clock --caps Fs --caps Stdio --caps Scheduler
