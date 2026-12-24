@@ -14,17 +14,17 @@ Lock {
       name: "geo"
       url: "https://github.com/adonm/blood-geo.git"
       version: "0.1.0"
-      ref: "refs/tags/v0.1.0"
-      commit: "08cf5426abd5d2a5ccff47623c9c0c9a121b2727"
-      hash: "blake3:4ea676f57744f4adf26fc0c5daebbb526cd0ccea39d15c8e99a566ed21301e2a"
+      ref: "refs/tags/v0.2.0"
+      commit: "162147e7409386c8c87925beeb559f3823efaec5"
+      hash: "blake3:cef09c0e6b1fdcf7d937366a751c9a7d1e8616be1d7ae0a8ffa0a17c2aae5a43"
     }
     LockedDep {
       name: "s3fifo"
       url: "https://github.com/adonm/blood-s3fifo.git"
       version: "0.1.1"
-      ref: "refs/tags/v0.1.1"
-      commit: "6bd776b88b52aa949ebf88ed81ac05ff0033872d"
-      hash: "blake3:7139bb48455d8bd3a7cad4f65e8f0eb48f45cee307a9c245a0beabab66506116"
+      ref: "refs/tags/v0.2.0"
+      commit: "b6484d78e502ef084624045d988a4c185a1b43b0"
+      hash: "blake3:098e18d3042d76a338bf3bbcca0a290b9ec2d3d210bb65b5389209ec1b93a11c"
       caps: [.Clock, .Scheduler]
     }
     LockedDep {
